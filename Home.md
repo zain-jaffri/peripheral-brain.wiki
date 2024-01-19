@@ -94,13 +94,13 @@
 	* [[why is Redis useful, why it might suck]]
 	* [[the most-useful Redis data types|Redis data types]]
 	* [[the most-useful Redis operations|Redis operations]]
-* CouchDB
+<!-- * CouchDB
 	* [[MapReduce]]
 * [[LevelDB]]
 * [[Cassandra]]
 * [[Riak]]
 * [[Neo4j]]
-* [[HDFS / HBase with Hadoop]]
+* [[HDFS / HBase with Hadoop]] -->
 
 ### Browsers
 * [[What is the DOM]]?
@@ -178,12 +178,12 @@
 	* [[compare React vs Angular]]
 	* [[Angular 1.x vs Angular 2]]
 	* [[Typescript]]
-* Backbone
+<!-- * Backbone
 	* [[what is Backbone?]]
-	* [[why Backbone is useful, why it might suck]]
-* Ember
+	* [[why Backbone is useful, why it might suck]] -->
+<!-- * Ember
 	* [[what is Ember?]]
-	* [[why Ember is useful, why it might suck]]
+	* [[why Ember is useful, why it might suck]] -->
 
 ### Code management
 * git
@@ -264,7 +264,7 @@
 	* [[data-hiding]]
 	* [[interface versus implementation]]
 
-### Networking
+<!-- ### Networking
 * [[TCP/IP]]
 * [[TCP vs. UDP]]
 * [[ports]]
@@ -284,17 +284,17 @@
 * [[CDN]]
 * [[DDOS]]
 * [[standards/RFC's]]
-* [[what really happens when you upload a file?]]
+* [[what really happens when you upload a file?]] -->
 
 ### Operationalizing / Productionizing your system
-* Scaling
+<!-- * Scaling
 	* [[vertical scaling]]
 	* [[horizontal scaling]]
 	* [[sharding]]
 	* [[caching]]
 	* [[Database replication]]
 * [[Monitoring]]
-* [[Configuration management]]
+* [[Configuration management]] -->
 * [[Branch management]]
 * [[Release management]]
 
@@ -302,7 +302,7 @@
 * [[Agile vs waterfall]]
 * [[MVP]]
 
-### Testing and writing testable code
+<!-- ### Testing and writing testable code
 * [[Try / Catch]]
 * [[Debugging with Chrome Dev Tools]]
 * [[Black-box vs white-box]]
@@ -317,7 +317,7 @@
 	* [[online CI services]]
 	* [[Jenkins]]
 * [[Mocking & Stubbing]]
-* [[How testing improves system design]]
+* [[How testing improves system design]] -->
 
 ### Security
 * [[Hashing vs encryption]]
